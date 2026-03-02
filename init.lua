@@ -21,8 +21,6 @@ vim.o.cursorline = true
 vim.o.scrolloff = 15
 vim.o.confirm = true
 
-require("marzouk")
-
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
 -- NOTE: easier window navigation
 --
@@ -116,7 +114,7 @@ require("lazy").setup({
 	-- Autocompletion
 	require("plugins.blink"),
 
-	require("plugins.tokyonight"),
+	require("plugins.themes"),
 
 	-- Highlight todo, notes, etc in comments
 	require("plugins.todoComment"),
@@ -175,5 +173,6 @@ require("lazy").setup({
 	},
 })
 
+require("marzouk")
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
