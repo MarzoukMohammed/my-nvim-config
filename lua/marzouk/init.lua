@@ -98,4 +98,4 @@ vim.keymap.set("n", "<leader>l", useCtrlT)
 vim.keymap.set("n", "<C-t>", ":tabnew<CR>:Ex<CR>", { desc = "Make new tab" })
 vim.keymap.set("n", "<leader>w", ":tabclose<CR>", { desc = "Close current tab" })
 
-vim.cmd.colorscheme("gotham") -- setting the default theme
+vim.cmd.colorscheme("tokyonight-night") -- setting the default theme
