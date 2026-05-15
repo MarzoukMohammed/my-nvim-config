@@ -125,6 +125,7 @@ return {
 				clangd = {},
 				pyright = {},
 				intelephense = {},
+				phpactor = {},
 				jdtls = {},
 				-- "" = {},
 				-- rust_analyzer = {},

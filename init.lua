@@ -127,6 +127,10 @@ require("lazy").setup({
 
 	require("plugins.noice"),
 
+	require("plugins.lint"),
+
+	require("plugins.autopairs"),
+
 	-- require("plugins.richPresence"),
 	-- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
 	-- init.lua. If you want these files, they are in the repository, so you can just download them and
@@ -176,6 +180,12 @@ require("lazy").setup({
 	},
 })
 
-require("marzouk")
+require("private.private")
+
+vim.api.nvim_create_user_command(
+	"Run",
+	require("private.autoRuner"),
+	{ desc = "i made it, it runs files based on there extention" }
+)
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
