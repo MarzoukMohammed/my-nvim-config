@@ -126,7 +126,7 @@ return {
 				pyright = {},
 				intelephense = {},
 				phpactor = {},
-				jdtls = {},
+				-- jdtls = {},
 				-- "" = {},
 				-- rust_analyzer = {},
 				--
